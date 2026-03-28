@@ -27,6 +27,8 @@ In the Misc tab, use Frame Sync Method: Sync with DWM (recommended). Alternative
 
 
 
+
+
 **RU**:
 - **Я кликаю на окно таймера, а нажатие происходит на окно, находящееся под ним.**
 
