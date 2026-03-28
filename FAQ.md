@@ -1,22 +1,27 @@
 **EN**:
 - I click on the timer window, but the click registers on the window underneath it.
+
 Answer: PhasmoTimer is a full-screen transparent overlay, and to allow you to click through it, it ceases to be the active window after the first click on another window (even though it remains visually on top). That is how it is designed to work. If you need to click on the timer window again, rather than through it, simply press Alt-Tab to switch to the timer overlay, then hover the cursor over the timer window and click on it.
 
 
 - I can’t set the exact size of the timer window.
+
 Answer: Hold down Ctrl and click on the slider. You can then enter the exact value using the keyboard.
 
 
 - When launching OBS and the game, the timer appears to lag.
+
 Answer: Try changing the ‘Hardware-accelerated GPU scheduling’ setting in your system and restarting your PC.
 Settings -> System -> Display -> Graphics -> Advanced graphics settings -> Hardware-accelerated GPU scheduling
 
 
 - The overlay FPS is lower than the screen refresh rate.
+
 Answer: If vertical synchronisation is enabled globally, disable it for PhasmoTimer (recommended), or use Frame Sync Method: VSync in the PhasmoTimer settings (Misc tab).
 
 
 - The overlay FPS is significantly higher than the screen refresh rate.
+
 Answer: In the Misc tab, use Frame Sync Method: Sync with DWM (recommended). Alternatively, if you are using Frame Sync Method: VSync, do not disable VSync for PhasmoTimer in the driver settings.
 
 
