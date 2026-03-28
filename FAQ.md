@@ -9,7 +9,6 @@ Answer: Hold down Ctrl and click on the slider. You can then enter the exact val
 
 - When launching OBS and the game, the timer appears to lag.
 Answer: Try changing the ‘Hardware-accelerated GPU scheduling’ setting in your system and restarting your PC.
-
 Settings -> System -> Display -> Graphics -> Advanced graphics settings -> Hardware-accelerated GPU scheduling
 
 
