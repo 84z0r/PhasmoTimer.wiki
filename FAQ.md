@@ -25,10 +25,6 @@ If vertical synchronisation is enabled globally, disable it for PhasmoTimer (rec
 In the Misc tab, use Frame Sync Method: Sync with DWM (recommended). Alternatively, if you are using Frame Sync Method: VSync, do not disable VSync for PhasmoTimer in the driver settings.
 
 
-
-
-
-
 **RU**:
 - **Я кликаю на окно таймера, а нажатие происходит на окно, находящееся под ним.**
 
